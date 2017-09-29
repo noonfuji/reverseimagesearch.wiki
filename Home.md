@@ -6,3 +6,6 @@ reverse image search API:
 http://mrisa.mage.me.uk/
 
 https://www.tineye.com/technology
+
+This page contains links to some instagram API tutorials:
+http://mashable.com/2013/09/19/instagram-api-uses/#01S7hGcSVmqV
