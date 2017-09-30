@@ -12,3 +12,6 @@ http://mashable.com/2013/09/19/instagram-api-uses/#01S7hGcSVmqV
 
 Shazam:
 http://coding-geek.com/how-shazam-works/
+
+Regression:
+https://www.tensorflow.org/get_started/mnist/beginners
