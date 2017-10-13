@@ -15,3 +15,9 @@ http://coding-geek.com/how-shazam-works/
 
 Regression:
 https://www.tensorflow.org/get_started/mnist/beginners
+
+Maybe useful for increasing the speed in OpenCV deep learning
+https://www.pyimagesearch.com/2017/10/09/optimizing-opencv-on-the-raspberry-pi/?__s=vndh39xixcfyw3mopbv3
+
+Histogram of oriented gradients - a feature descriptor used in computer vision and image processing for the purpose of object detection
+https://en.wikipedia.org/wiki/Histogram_of_oriented_gradients
