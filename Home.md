@@ -21,3 +21,6 @@ https://www.pyimagesearch.com/2017/10/09/optimizing-opencv-on-the-raspberry-pi/?
 
 Histogram of oriented gradients - a feature descriptor used in computer vision and image processing for the purpose of object detection
 https://en.wikipedia.org/wiki/Histogram_of_oriented_gradients
+
+Distance functions:
+https://www.pyimagesearch.com/2014/02/17/building-an-image-search-engine-defining-your-similarity-metric-step-3-of-4/?__s=vndh39xixcfyw3mopbv3
