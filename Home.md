@@ -24,3 +24,6 @@ https://en.wikipedia.org/wiki/Histogram_of_oriented_gradients
 
 Distance functions:
 https://www.pyimagesearch.com/2014/02/17/building-an-image-search-engine-defining-your-similarity-metric-step-3-of-4/?__s=vndh39xixcfyw3mopbv3
+
+Places: A 10 million Image Database for Scene Recognition:
+http://places2.csail.mit.edu/PAMI_places.pdf
