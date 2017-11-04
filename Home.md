@@ -35,3 +35,4 @@ https://flyyufelix.github.io/2016/10/03/fine-tuning-in-keras-part1.html
 
 Microsoft data science virtual machine:
 https://azure.microsoft.com/en-us/services/virtual-machines/data-science-virtual-machines/
+How to access the VM: https://github.com/Microsoft/AI-Immersion-Workshop/tree/master/Applied%20Machine%20Learning%20for%20Developers/R%20server%20Tools%20for%20scaling%20R%20using%20Azure
