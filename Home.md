@@ -32,3 +32,6 @@ Fine-tuning/transfer learning using a pretrained model:
 https://www.analyticsvidhya.com/blog/2017/06/transfer-learning-the-art-of-fine-tuning-a-pre-trained-model/
 https://medium.com/towards-data-science/transfer-learning-using-keras-d804b2e04ef8
 https://flyyufelix.github.io/2016/10/03/fine-tuning-in-keras-part1.html
+
+Microsoft data science virtual machine:
+https://azure.microsoft.com/en-us/services/virtual-machines/data-science-virtual-machines/
