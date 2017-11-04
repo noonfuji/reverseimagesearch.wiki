@@ -27,3 +27,7 @@ https://www.pyimagesearch.com/2014/02/17/building-an-image-search-engine-definin
 
 Places: A 10 million Image Database for Scene Recognition:
 http://places2.csail.mit.edu/PAMI_places.pdf
+
+Fine-tuning/transfer learning using a pretrained model:
+https://www.analyticsvidhya.com/blog/2017/06/transfer-learning-the-art-of-fine-tuning-a-pre-trained-model/
+https://medium.com/towards-data-science/transfer-learning-using-keras-d804b2e04ef8
